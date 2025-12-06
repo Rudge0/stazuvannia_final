@@ -1,0 +1,53 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django stuff
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+db.sqlite3
+media/
+staticfiles/
+static/
+
+# Environment variables
+.env
+*.env
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+
+# Playwright
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Node (if installed for Playwright)
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Compiled
+*.so
+*.dll
+*.dylib
+
+# Backup files
+*.bak
+*.swp
+*.tmp
